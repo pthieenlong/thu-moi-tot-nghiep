@@ -1570,14 +1570,14 @@
                 id="fileLabel"
                 >＋ Gửi kèm một tấm ảnh (không bắt buộc)</span
               ><img id="preview" alt="Ảnh bạn chọn" hidden
-            /></label>
+            /></label> -->
             <input
               class="hp"
               name="website"
               tabindex="-1"
               autocomplete="off"
               aria-hidden="true"
-            /> -->
+            />
             <button class="btn" type="submit" id="gbBtn">Xác nhận</button>
             <p class="rsvp-msg" id="rsvpMsg" aria-live="polite"></p>
           </form>
@@ -1987,7 +1987,7 @@
         msg.textContent = "";
         try {
           let photo = "";
-          if (f.photo.files[0]) {
+          if (f.photo?.files[0]) {
             try {
               photo = await shrink(f.photo.files[0]);
             } catch {
